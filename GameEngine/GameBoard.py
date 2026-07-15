@@ -1,11 +1,11 @@
 
 
 import json
-from Player import Player
-from Territory import Territory
-from Card import Card
-from CardDeck import CardDeck
-from Logger import Logger
+from .Player import Player
+from .Territory import Territory
+from .Card import Card
+from .CardDeck import CardDeck
+from .Logger import Logger
 import random
 
 class GameBoard:
@@ -14,9 +14,9 @@ class GameBoard:
     _cardDeck = None
     log = Logger("GameBoard")
 
-    def __init__(self, path = None):
-        if path is None:
-            path = 'model/territories.json'
+    def __init__(self):
+
+        path = "GameEngine/model/territories.json"
 
         if self.load(path):
             
@@ -52,15 +52,8 @@ class GameBoard:
         with open(filepath, 'r') as file: 
            
             for elem in json.load(file):
-                if elem["player"] is None:
-                    newPlayer = None
-                else:
-                    newPlayer = Player(elem["player"])
-
                 newTerritory = Territory(
                     name = elem["name"],
-                    units = elem["units"],
-                    player = newPlayer,
                     adjacent = elem["adjacent"]
                 )
                 self._territories.append(newTerritory)

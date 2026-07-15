@@ -1,5 +1,5 @@
-from Card import Card
-from Logger import Logger
+from .Card import Card
+from .Logger import Logger
 import random
 
 class CardDeck:
@@ -8,9 +8,7 @@ class CardDeck:
     _discardPile = []
     log = Logger("CardDeck")
     def __init__(self):
-
-        pass
-            
+        pass          
 
     def addToDrawPile(self, card):
         self._drawPile.append(card)

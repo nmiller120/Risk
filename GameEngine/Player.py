@@ -1,5 +1,5 @@
-from Logger import Logger
-from PlayerTurn import PlayerTurn
+from .Logger import Logger
+from .PlayerTurn import PlayerTurn
 
 class Player:
 
@@ -13,7 +13,6 @@ class Player:
         if not isinstance(name, str):
             raise Exception("Player name must be a string.")
         self.name = name
-
 
     def removeUnits(self, count):
         

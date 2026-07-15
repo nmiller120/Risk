@@ -1,9 +1,9 @@
 
-from GameState import GameState
-from GameBoard import GameBoard
-from Player import Player
-from Attack import Attack
-from Util import *
+from .GameState import GameState
+from .GameBoard import GameBoard
+from .Player import Player
+from .Attack import Attack
+from .Util import *
 
 class Prompter:
 

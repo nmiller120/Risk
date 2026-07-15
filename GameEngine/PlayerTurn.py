@@ -1,5 +1,5 @@
 
-import Logger
+from .Logger import Logger
 
 class PlayerTurn:
 
@@ -10,7 +10,7 @@ class PlayerTurn:
     FORTIFY = 2
     OUT_OF_TURN = 3
 
-    log = Logger.Logger("PlayerTurn")
+    log = Logger("PlayerTurn")
 
     def __init__(self):
         self._phase = self.RECRUIT

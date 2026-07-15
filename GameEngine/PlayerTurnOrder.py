@@ -1,5 +1,5 @@
-from Player import Player
-from Logger import Logger
+from .Player import Player
+from .Logger import Logger
 
 class PlayerTurnOrder:
 

@@ -4,7 +4,7 @@ class Logger:
 
     loggerName = None
     logLevel = None
-    def __init__(self, loggerName, logLevel = "ON"):
+    def __init__(self, loggerName, logLevel = "OFF"):
         self.loggerName = loggerName
         self.logLevel = logLevel
 

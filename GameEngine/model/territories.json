@@ -1,0 +1,412 @@
+[
+	{
+		"continent": "north_america",
+		"name": "alaska",
+		"adjacent": [
+			"northwest_territory",
+			"alberta"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "northwest_territory",
+		"adjacent": [
+			"alaska",
+			"alberta",
+			"ontario",
+			"greenland"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "greenland",
+		"adjacent": [
+			"northwest_territory",
+			"quebec"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "alberta",
+		"adjacent": [
+			"alaska",
+			"northwest_territory",
+			"ontario",
+			"western_united_states"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "ontario",
+		"adjacent": [
+			"northwest_territory",
+			"alberta",
+			"western_united_states",
+			"eastern_united_states",
+			"quebec"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "quebec",
+		"adjacent": [
+			"greenland",
+			"ontario",
+			"eastern_united_states"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "western_united_states",
+		"adjacent": [
+			"alberta",
+			"ontario",
+			"eastern_united_states",
+			"central_america"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "eastern_united_states",
+		"adjacent": [
+			"central_america",
+			"western_united_states",
+			"ontario",
+			"quebec"
+		]
+	},
+	{
+		"continent": "north_america",
+		"name": "central_america",
+		"adjacent": [
+			"western_united_states",
+			"eastern_united_states"
+		]
+	},
+	{
+		"continent": "south_america",
+		"name": "venezuela",
+		"adjacent": [
+			"central_america",
+			"peru",
+			"brazil"
+		]
+	},
+	{
+		"continent": "south_america",
+		"name": "peru",
+		"adjacent": [
+			"venezuela",
+			"argentina",
+			"brazil"
+		]
+	},
+	{
+		"continent": "south_america",
+		"name": "brazil",
+		"adjacent": [
+			"venezuela",
+			"peru",
+			"argentina",
+			"north_africa"
+		]
+	},
+	{
+		"continent": "south_america",
+		"name": "argentina",
+		"adjacent": [
+			"peru",
+			"brazil"
+		]
+	},
+	{
+		"continent": "africa",
+		"name": "north_africa",
+		"adjacent": [
+			"brazil",
+			"western_europe",
+			"egypt",
+			"east_africa",
+			"congo"
+		]
+	},
+	{
+		"continent": "africa",
+		"name": "egypt",
+		"adjacent": [
+			"north_africa",
+			"east_africa",
+			"middle_east",
+			"southern_europe"
+		]
+	},
+	{
+		"continent": "africa",
+		"name": "east_africa",
+		"adjacent": [
+			"egypt",
+			"congo",
+			"madagascar",
+			"south_africa",
+			"north_africa",
+			"middle_east"
+		]
+	},
+	{
+		"continent": "africa",
+		"name": "congo",
+		"adjacent": [
+			"north_africa",
+			"east_africa",
+			"south_africa"
+		]
+	},
+	{
+		"continent": "africa",
+		"name": "south_africa",
+		"adjacent": [
+			"madagascar",
+			"east_africa",
+			"congo"
+		]
+	},
+	{
+		"continent": "africa",
+		"name": "madagascar",
+		"adjacent": [
+			"east_africa",
+			"south_africa"
+		]
+	},
+	{
+		"continent": "europe",
+		"name": "iceland",
+		"adjacent": [
+			"greenland",
+			"great_britain",
+			"scandinavia"
+		]
+	},
+	{
+		"continent": "europe",
+		"name": "great_britain",
+		"adjacent": [
+			"western_europe",
+			"northern_europe",
+			"scandinavia",
+			"iceland"
+		]
+	},
+	{
+		"continent": "europe",
+		"name": "scandinavia",
+		"adjacent": [
+			"ukraine",
+			"northern_europe",
+			"great_britain",
+			"iceland"
+		]
+	},
+	{
+		"continent": "europe",
+		"name": "southern_europe",
+		"adjacent": [
+			"egypt",
+			"middle_east",
+			"western_europe",
+			"northern_europe",
+			"north_africa",
+			"ukraine"
+		]
+	},
+	{
+		"continent": "europe",
+		"name": "ukraine",
+		"adjacent": [
+			"scandinavia",
+			"northern_europe",
+			"southern_europe",
+			"middle_east",
+			"afghanistan",
+			"ural"
+		]
+	},
+	{
+		"continent": "europe",
+		"name": "northern_europe",
+		"adjacent": [
+			"ukraine",
+			"southern_europe",
+			"western_europe",
+			"scandinavia",
+			"great_britain"
+		]
+	},
+	{
+		"continent": "europe",
+		"name": "western_europe",
+		"adjacent": [
+			"north_africa",
+			"great_britain",
+			"northern_europe",
+			"southern_europe"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "ural",
+		"adjacent": [
+			"siberia",
+			"china",
+			"afghanistan",
+			"ukraine"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "siberia",
+		"adjacent": [
+			"irkutsk",
+			"yakursk",
+			"mongolia",
+			"china",
+			"ural"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "yakursk",
+		"adjacent": [
+			"irkutsk",
+			"kamchatka",
+			"siberia"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "kamchatka",
+		"adjacent": [
+			"mongolia",
+			"yakursk",
+			"irkutsk",
+			"japan",
+			"alaska"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "irkutsk",
+		"adjacent": [
+			"kamchatka",
+			"mongolia",
+			"yakursk",
+			"siberia"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "japan",
+		"adjacent": [
+			"kamchatka",
+			"mongolia"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "mongolia",
+		"adjacent": [
+			"japan",
+			"china",
+			"kamchatka",
+			"irkutsk",
+			"siberia"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "china",
+		"adjacent": [
+			"siam",
+			"india",
+			"afghanistan",
+			"ural",
+			"siberia",
+			"mongolia"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "siam",
+		"adjacent": [
+			"india",
+			"china",
+			"indonesia"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "india",
+		"adjacent": [
+			"china",
+			"siam",
+			"afghanistan",
+			"middle_east"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "middle_east",
+		"adjacent": [
+			"east_africa",
+			"egypt",
+			"southern_europe",
+			"ukraine",
+			"afghanistan",
+			"india"
+		]
+	},
+	{
+		"continent": "asia",
+		"name": "afghanistan",
+		"adjacent": [
+			"ukraine",
+			"middle_east",
+			"india",
+			"china",
+			"ural"
+		]
+	},
+	{
+		"continent": "australia",
+		"name": "indonesia",
+		"adjacent": [
+			"siam",
+			"western_australia"
+		]
+	},
+	{
+		"continent": "australia",
+		"name": "new_guinea",
+		"adjacent": [
+			"eastern_australia",
+			"indonesia",
+			"western_australia"
+		]
+	},
+	{
+		"continent": "australia",
+		"name": "western_australia",
+		"adjacent": [
+			"eastern_australia",
+			"indonesia"
+		]
+	},
+	{
+		"continent": "australia",
+		"name": "eastern_australia",
+		"adjacent": [
+			"western_australia",
+			"new_guinea"
+		]
+	}
+]

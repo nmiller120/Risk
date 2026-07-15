@@ -1,5 +1,5 @@
 import random
-from Logger import Logger
+from .Logger import Logger
 
 class Attack:
     _attacker = None

@@ -1,4 +1,4 @@
-from Logger import Logger
+from .Logger import Logger
 
 class Territory:
     name = None
@@ -106,6 +106,14 @@ class Territory:
             return player
         else:
             raise Exception("Territory already claimed by Player: %s." % self.whoOwns().name)
+
+    def getJSON(self):
+        return {
+            "name": self.name,
+		    "units": self.units,
+		    "player": self.player.name,
+            "adjacent": self.getAdjacentNames()
+            }
 
         
         
